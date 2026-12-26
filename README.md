@@ -55,15 +55,3 @@ This repository collects procedural C++ exercises, algorithmic utilities, and la
 > **Core Focus:** Dynamic Nodes, Recursion
 - **Description:** Pointer-based node structure (`left` / `right` links) with recursive traversal routines.
 - **Notes:** File name reflects the original lab assignment; verify whether the implementation is strictly a binary search tree or a general recursive tree before citing it in interviews.
-
----
-
-### 🚀 Compilation & Execution Guide
-
-Each source file is intended to be compiled standalone with a `C++11` (or newer) compiler:
-
-```bash
-git clone https://github.com/AriannaSiniscalchi/cpp-core-programming.git
-cd cpp-core-programming
-g++ -std=c++17 -Wall -Wextra -pedantic Calcolatrice.cpp -o calcolatrice
-./calcolatrice
